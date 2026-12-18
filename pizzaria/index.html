@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fornalha Pizzaria</title>
+  <meta name="claude:search" content="Site de pizzaria com forno a lenha: cardápio com fotos, pedido com tamanhos, meio a meio, bordas e cupom, enviado pronto pelo WhatsApp. Visual vermelho tomate com uma pizza girando no topo, combos, taxa de entrega por bairro, horários com aviso de aberto agora, unidades e perguntas frequentes. Modelo de site para delivery de pizza, landing page de restaurante." />
+  <meta name="description" content="Fornalha Pizzaria: massa de fermentação natural por 48 horas, forno a lenha e entrega rápida. Monte seu pedido e envie pelo WhatsApp." />
+  <meta name="theme-color" content="#d62a1e" />
+  <meta property="og:title" content="Fornalha Pizzaria" />
+  <meta property="og:description" content="Pizza napolitana de forno a lenha, entregue quentinha na sua casa." />
+  <meta property="og:image" content="assets/img/hero-pizza.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c.8 3.4 4.8 5.2 4.8 10.3a4.8 4.8 0 0 1-9.6 0c0-2.2.9-3.9 2.2-5.2 0 1.7.4 3 1.7 3.5C10.7 7.2 11.1 4.6 12 2z" fill="currentColor"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l1 14H5L6 7zm3 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 3c.3 2.3 1.6 3.8 4 4v3.1a7 7 0 0 1-4-1.3v6.4A5.8 5.8 0 1 1 10.8 9.4v3.2a2.7 2.7 0 1 0 2.7 2.7V3h3.1z" fill="currentColor"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M12 22V9m0 4c-3 0-5-2-5-5 3 0 5 2 5 5zm0 0c3 0 5-2 5-5-3 0-5 2-5 5zm0-4c-2.2 0-3.6-1.6-3.6-3.8 2.2 0 3.6 1.6 3.6 3.8zm0 0c2.2 0 3.6-1.6 3.6-3.8-2.2 0-3.6 1.6-3.6 3.8zM12 5V2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19 13 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 17h6l2-6h-4l-2 3H7M14 7h3l3 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#cardapio">Pular para o cardápio</a>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="logo" href="#inicio" aria-label="Fornalha Pizzaria, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#fff8f0"/><path d="M32 11c2 8 11 12 11 24a11 11 0 0 1-22 0c0-5 2-9 5-12 0 4 1 7 4 8-1-8 0-14 2-20z" fill="#d62a1e"/><path d="M32 30c1 4 5 6 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z" fill="#ffc43d"/></svg>
+      <span>Fornalha<small>pizzaria · forno a lenha</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#combos">Combos</a>
+      <a href="#sobre">Nossa massa</a>
+      <a href="#entrega">Entrega</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="top-act">
+      <button class="cart-btn" id="cartOpen" type="button" aria-label="Abrir carrinho">
+        <svg><use href="#i-bag"/></svg>
+        <span class="cart-n" id="cartCount" hidden>0</span>
+      </button>
+      <a class="btn btn-light hide-s" href="#cardapio">Peça agora</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-in">
+      <div class="hero-txt">
+        <p class="status" id="status"><i></i><span>Confira nosso horário</span></p>
+        <h1>Pizza de verdade, direto do forno a lenha.</h1>
+        <p class="lead">Massa de fermentação natural por 48 horas, tomate pelado italiano e mozzarella fresca. Assada a 450 °C em 90 segundos e entregue quentinha na sua porta.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light btn-lg" href="#cardapio">Ver cardápio <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" id="heroWa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Pedir no WhatsApp</a>
+        </div>
+        <ul class="facts">
+          <li><b>48h</b><span>de fermentação da massa</span></li>
+          <li><b>450 °C</b><span>no forno a lenha</span></li>
+          <li><b id="heroTempo">35 min</b><span>tempo médio de entrega</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="disc"><img src="assets/img/hero-pizza.jpg" alt="" width="960" height="960" fetchpriority="high" /></div>
+        <p class="note n1">manjericão colhido no dia</p>
+        <p class="note n2">fior di latte de verdade</p>
+        <p class="note n3">borda aerada e tostada</p>
+        <svg class="arrow a1" viewBox="0 0 120 70"><path d="M4 8c40 0 80 12 104 50m0 0-14-4m14 4 2-14" /></svg>
+        <svg class="arrow a2" viewBox="0 0 120 70"><path d="M116 10C80 6 34 20 12 54m0 0 15-2m-15 2-1-15" /></svg>
+        <svg class="arrow a3" viewBox="0 0 120 70"><path d="M114 60C80 66 38 54 10 18m0 0 1 15m-1-15 14 4" /></svg>
+        <span class="price-badge"><small>Margherita grande</small><b id="heroPrice">R$ 79</b></span>
+      </div>
+    </div>
+    <svg class="edge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V22C90 38 150 4 240 14S390 42 480 30 630 2 720 12 870 44 960 32 1110 4 1200 14 1350 40 1440 22V60Z"/></svg>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-in" id="ticker"></div>
+  </div>
+
+  <!-- ===================== CARDÁPIO ===================== -->
+  <section class="band menu" id="cardapio">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Cardápio</h2>
+          <p>Toque em um sabor para escolher o tamanho, a borda ou montar meio a meio.</p>
+        </div>
+        <label class="search" for="busca">
+          <svg><use href="#i-search"/></svg>
+          <input id="busca" type="search" placeholder="Buscar sabor ou ingrediente" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="tabs" role="tablist" id="tabs"></div>
+
+      <div class="grid" id="grid"></div>
+      <div class="list" id="list"></div>
+      <p class="empty" id="empty" hidden>Nenhum sabor encontrado. Tente outra palavra.</p>
+    </div>
+  </section>
+
+  <!-- ===================== COMBOS ===================== -->
+  <section class="band combos" id="combos">
+    <div class="wrap">
+      <div class="combos-head">
+        <h2>Combos para dividir</h2>
+        <p>Pizza, doce e bebida num preço só. Você escolhe os sabores.</p>
+      </div>
+      <div class="combo-grid" id="comboGrid"></div>
+      <div class="coupon">
+        <svg><use href="#i-tag"/></svg>
+        <p>Primeiro pedido? Use o cupom <b>BEMVINDO10</b> no carrinho e ganhe 10% de desconto.</p>
+        <button class="btn btn-sm btn-dark" type="button" id="copyCoupon">Copiar cupom</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOSSA MASSA ===================== -->
+  <section class="band about" id="sobre">
+    <div class="wrap about-in">
+      <figure class="about-pic">
+        <img src="assets/img/forno.jpg" alt="Pizza saindo do forno a lenha, com o fogo aceso ao fundo" loading="lazy" width="1400" height="930" />
+        <figcaption>O forno chega a 450 °C e assa cada pizza em cerca de 90 segundos.</figcaption>
+      </figure>
+      <div class="about-txt">
+        <h2>Feita devagar, assada em segundos.</h2>
+        <p class="lead-dark">A gente leva dois dias para preparar uma massa que fica pronta em um minuto e meio. É esse tempo que deixa a borda leve, cheia de bolhas e fácil de digerir.</p>
+        <ul class="steps">
+          <li><span class="ic"><svg><use href="#i-wheat"/></svg></span><div><h3>Fermentação de 48 horas</h3><p>Farinha italiana tipo 00, água, sal e fermento natural. Só isso, descansando na geladeira.</p></div></li>
+          <li><span class="ic"><svg><use href="#i-leaf"/></svg></span><div><h3>Ingredientes frescos todo dia</h3><p>Tomate pelado italiano, mozzarella fior di latte e manjericão que chega pela manhã.</p></div></li>
+          <li><span class="ic"><svg><use href="#i-flame"/></svg></span><div><h3>Forno a lenha a 450 °C</h3><p>O calor forte tosta a borda por fora e deixa o miolo macio, com aquele leve defumado.</p></div></li>
+          <li><span class="ic"><svg><use href="#i-moto"/></svg></span><div><h3>Chega como saiu do forno</h3><p>Caixa com respiro, que não deixa a massa murchar, e entregadores da própria casa.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROMO ===================== -->
+  <section class="promo">
+    <img src="assets/img/tabua.jpg" alt="Pizza inteira sobre tábua de madeira, com tomates e manjericão ao lado" loading="lazy" width="900" height="1200" />
+    <div class="promo-txt">
+      <p class="hand">toda terça e quarta</p>
+      <h2>A segunda pizza grande sai pela metade do preço.</h2>
+      <p>Vale para qualquer sabor no delivery e no salão. O desconto entra na mais barata das duas.</p>
+      <a class="btn btn-light btn-lg" href="#cardapio">Escolher sabores <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ===================== ENTREGA ===================== -->
+  <section class="band delivery" id="entrega">
+    <div class="wrap del-in">
+      <div>
+        <h2>Entregamos no seu bairro?</h2>
+        <p>Digite o nome do bairro para ver a taxa e o tempo de entrega. Pedido mínimo de <b id="pedMin">R$ 40</b>.</p>
+        <label class="search big" for="bairroBusca">
+          <svg><use href="#i-pin"/></svg>
+          <input id="bairroBusca" type="search" placeholder="Ex.: Moema" autocomplete="off" />
+        </label>
+        <p class="bairro-res" id="bairroRes" aria-live="polite"></p>
+      </div>
+      <ul class="bairros" id="bairros"></ul>
+    </div>
+  </section>
+
+  <!-- ===================== UNIDADES ===================== -->
+  <section class="band units" id="unidades">
+    <div class="wrap units-in">
+      <figure class="units-pic">
+        <img src="assets/img/salao.jpg" alt="Salão da pizzaria com mesas de madeira e luminárias pendentes" loading="lazy" width="1400" height="1000" />
+      </figure>
+      <div class="units-txt">
+        <h2>Venha comer no salão</h2>
+        <div class="unit-list" id="unitList"></div>
+        <h3 class="h-hours">Horário de funcionamento</h3>
+        <ul class="hours" id="hours"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section class="band gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Direto do nosso Instagram</h2>
+          <p>Marque a gente nas suas fotos para aparecer aqui.</p>
+        </div>
+        <a class="btn btn-outline" id="igLink" href="#" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg> <span id="igHandle">@fornalhapizzaria</span></a>
+      </div>
+      <div class="g-grid">
+        <img src="assets/img/fatia.jpg" alt="Mão pegando uma fatia de pizza com mozzarella" loading="lazy" />
+        <img src="assets/img/pepperoni-top.jpg" alt="Pizza de salame e pepperoni vista de cima" loading="lazy" />
+        <img src="assets/img/funghi.jpg" alt="Pizza de cogumelos fatiada sobre a mesa" loading="lazy" />
+        <img src="assets/img/fornalha.jpg" alt="Pizza da casa fatiada com tomates e alecrim" loading="lazy" />
+        <img src="assets/img/rustica.jpg" alt="Fatia de pizza rústica sendo puxada com queijo derretido" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DÚVIDAS ===================== -->
+  <section class="band faq" id="duvidas">
+    <div class="wrap faq-in">
+      <div class="faq-side">
+        <h2>Perguntas frequentes</h2>
+        <p>Não achou o que procurava? Nossa equipe responde rapidinho no WhatsApp.</p>
+        <a class="btn btn-red" id="faqWa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Falar com a gente</a>
+      </div>
+      <div class="faq-list">
+        <details open><summary>Como funciona o pedido pelo site?</summary><p>Escolha os sabores, monte o carrinho e toque em “Enviar pedido pelo WhatsApp”. A mensagem chega pronta para a nossa equipe, com itens, endereço e forma de pagamento. A gente confirma em poucos minutos.</p></details>
+        <details><summary>Posso pedir pizza meio a meio?</summary><p>Pode. Nos tamanhos média e grande, escolha o segundo sabor na janela da pizza. O preço é o do sabor mais caro.</p></details>
+        <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Pix, cartão de crédito ou débito na entrega e dinheiro. Também aceitamos vale-refeição das principais bandeiras no salão.</p></details>
+        <details><summary>Tem opção vegetariana ou sem lactose?</summary><p>Os sabores com a etiqueta “Vegetariana” não levam carne. Para massa sem lactose ou mozzarella vegana, escreva nas observações do pedido.</p></details>
+        <details><summary>Vocês fazem rodízio ou eventos?</summary><p>Levamos o forno a lenha para festas e eventos com mais de 40 pessoas. Chame no WhatsApp para receber um orçamento.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="final">
+    <div class="wrap final-in">
+      <h2>Bateu a fome? O forno já está aceso.</h2>
+      <div class="hero-cta">
+        <a class="btn btn-light btn-lg" href="#cardapio">Montar meu pedido <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-lg" id="finalWa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> <span id="finalTel">(11) 95555-0123</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="#inicio" aria-label="Fornalha Pizzaria, início">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#d62a1e"/><path d="M32 11c2 8 11 12 11 24a11 11 0 0 1-22 0c0-5 2-9 5-12 0 4 1 7 4 8-1-8 0-14 2-20z" fill="#fff8f0"/><path d="M32 30c1 4 5 6 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z" fill="#ffc43d"/></svg>
+        <span>Fornalha<small>pizzaria · forno a lenha</small></span>
+      </a>
+      <p>Pizza napolitana de fermentação natural, assada no forno a lenha.</p>
+      <div class="social">
+        <a href="#" id="soIg" aria-label="Instagram" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noopener"><svg><use href="#i-tt"/></svg></a>
+        <a href="#" id="soWa" aria-label="WhatsApp" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <ul>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#combos">Combos</a></li>
+        <li><a href="#sobre">Nossa massa</a></li>
+        <li><a href="#entrega">Áreas de entrega</a></li>
+        <li><a href="#unidades">Unidades</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul class="foot-contact" id="footContact"></ul>
+    </div>
+    <div>
+      <h4>Horário</h4>
+      <ul class="foot-hours" id="footHours"></ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© <span id="ano">2026</span> Fornalha Pizzaria. Site de demonstração: marca, preços, endereços e telefones são fictícios.</p>
+    <p>Fotos: Unsplash</p>
+  </div>
+</footer>
+
+<!-- Barra fixa do carrinho (celular) -->
+<button class="cart-bar" id="cartBar" type="button" hidden>
+  <span><b id="cartBarN">0 itens</b> no carrinho</span>
+  <span>Ver pedido · <b id="cartBarT">R$ 0,00</b></span>
+</button>
+
+<!-- WhatsApp flutuante -->
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<!-- ===================== JANELA DO PRODUTO ===================== -->
+<dialog class="modal" id="modal" aria-labelledby="mTitle">
+  <form method="dialog" class="m-in" id="mForm">
+    <button class="m-close" type="button" id="mClose" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
+    <div class="m-pic" id="mPic"></div>
+    <div class="m-body">
+      <h3 id="mTitle">Sabor</h3>
+      <p class="m-desc" id="mDesc"></p>
+      <div id="mOpts"></div>
+      <label class="field" for="mObs"><span>Observações</span>
+        <textarea id="mObs" rows="2" placeholder="Ex.: sem cebola, bem assada"></textarea>
+      </label>
+    </div>
+    <div class="m-foot">
+      <div class="qty" aria-label="Quantidade">
+        <button type="button" id="mMinus" aria-label="Diminuir"><svg><use href="#i-minus"/></svg></button>
+        <output id="mQty">1</output>
+        <button type="button" id="mPlus" aria-label="Aumentar"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <button class="btn btn-red btn-lg m-add" type="submit" id="mAdd">Adicionar · <span id="mTotal">R$ 0,00</span></button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ===================== CARRINHO ===================== -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Carrinho" aria-hidden="true" inert>
+  <div class="d-head">
+    <h3>Seu pedido</h3>
+    <button class="m-close static" type="button" id="cartClose" aria-label="Fechar carrinho"><svg><use href="#i-x"/></svg></button>
+  </div>
+  <div class="d-body">
+    <div class="d-empty" id="dEmpty">
+      <svg><use href="#i-bag"/></svg>
+      <p>Seu carrinho está vazio.</p>
+      <a class="btn btn-red" href="#cardapio" id="dEmptyBtn">Ver cardápio</a>
+    </div>
+    <ul class="d-items" id="dItems"></ul>
+
+    <form class="checkout" id="checkout" novalidate>
+      <div class="seg" role="radiogroup" aria-label="Tipo de pedido">
+        <label><input type="radio" name="tipo" id="tipoEntrega" value="entrega" checked /><span>Entrega</span></label>
+        <label><input type="radio" name="tipo" id="tipoRetirada" value="retirada" /><span>Retirar na loja</span></label>
+      </div>
+      <label class="field" for="cNome"><span>Seu nome</span><input id="cNome" name="nome" autocomplete="name" required /></label>
+      <label class="field" for="cTel"><span>Telefone</span><input id="cTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required /></label>
+      <div class="entrega-fields" id="entregaFields">
+        <label class="field" for="cBairro"><span>Bairro</span><select id="cBairro" name="bairro" required></select></label>
+        <label class="field" for="cEnd"><span>Endereço com número e complemento</span><input id="cEnd" name="endereco" autocomplete="street-address" required /></label>
+      </div>
+      <label class="field" id="lojaField" for="cLoja" hidden><span>Unidade para retirada</span><select id="cLoja" name="loja"></select></label>
+      <label class="field" for="cPag"><span>Forma de pagamento</span>
+        <select id="cPag" name="pagamento">
+          <option>Pix</option>
+          <option>Cartão de crédito na entrega</option>
+          <option>Cartão de débito na entrega</option>
+          <option>Dinheiro</option>
+        </select>
+      </label>
+      <label class="field" for="cTroco" id="trocoField" hidden><span>Troco para quanto?</span><input id="cTroco" name="troco" inputmode="decimal" placeholder="Ex.: 100" /></label>
+      <div class="cupom">
+        <label class="field" for="cCupom"><span>Cupom de desconto</span><input id="cCupom" name="cupom" autocomplete="off" placeholder="Ex.: BEMVINDO10" /></label>
+        <button class="btn btn-outline" type="button" id="cupomBtn">Aplicar</button>
+      </div>
+      <p class="cupom-msg" id="cupomMsg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="d-foot" id="dFoot">
+    <dl class="sum">
+      <div><dt>Subtotal</dt><dd id="sSub">R$ 0,00</dd></div>
+      <div><dt id="sTaxaL">Entrega</dt><dd id="sTaxa">R$ 0,00</dd></div>
+      <div id="sDescRow" hidden><dt>Desconto</dt><dd id="sDesc">R$ 0,00</dd></div>
+      <div class="tot"><dt>Total</dt><dd id="sTot">R$ 0,00</dd></div>
+    </dl>
+    <p class="form-err" id="formErr" aria-live="assertive"></p>
+    <button class="btn btn-wa btn-lg" type="button" id="sendWa"><svg><use href="#i-wa"/></svg> Enviar pedido pelo WhatsApp</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
